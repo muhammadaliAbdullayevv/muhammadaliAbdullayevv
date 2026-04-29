@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Muhammadali 👋
 
-<!--
-**muhammadaliAbdullayevv/muhammadaliAbdullayevv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software engineer from Uzbekistan.
 
-Here are some ideas to get you started:
+## Projects
+- Anonymous Telegram Chat Bot
+- PDF & Audiobook Telegram Bot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Python • Telegram Bot API • Git • GitHub
+
+## Currently Learning
+- Backend Development
+- Full-Stack Web Development
+- AI-Assisted Programming
