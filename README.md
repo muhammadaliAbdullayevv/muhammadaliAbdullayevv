@@ -1,6 +1,6 @@
 # Hi, I'm Muhammadali 👋
 
-Aspiring software engineer from Uzbekistan.
+Aspiring Software Engineer from Uzbekistan focused on Python automation, Telegram bots, and backend development.
 
 ## Projects
 - Anonymous Telegram Chat Bot
